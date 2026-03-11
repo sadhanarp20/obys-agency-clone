@@ -1,0 +1,1151 @@
+
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Plain Light';
+    color: white;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+}
+body{
+    overflow-x: hidden;
+}
+
+
+
+
+/* corsor */
+ .musefollower{
+    border: 2px solid #dbd6d6;
+    background-color: rgb(255, 255, 255);
+    scale: 2;
+    mix-blend-mode: difference;
+ }
+
+
+/* loaderpage */
+#loader{
+  height: 100%;
+  width: 100%;
+  position: fixed;
+  z-index: 9999;
+  background-color: #030303;
+  padding: 25vh 10vw;
+}
+
+.line{
+    /* background-color: red; */
+    height: fit-content;
+     overflow: hidden;
+     display: flex;
+     align-items: center;
+     justify-content: flex-start;
+     gap: 3vw;
+}
+
+#line1-part1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1vw;
+}
+#line1-part1 h5, #line1-part1 h6{
+    font-size: 3vw;
+    font-weight: 100;
+    font-family:"Silk Serif";
+}
+#line1-part1 h5{
+    /* background-color: red; */
+    width: 5vw;
+    text-align: right;
+}
+.line h1{
+    font-size: 6.3vw;
+    text-transform: uppercase;
+    font-weight: 900;
+    /* overflow: hidden; */
+}
+
+.line h2{
+    font-size: 5vw;
+    text-transform: uppercase;
+    font-weight: 900;
+    /* animation: loaderanime; */
+    opacity: 0;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+
+
+
+@keyframes loaderanime{
+    0%{
+        font-family:'Times New Roman', Times, serif;/* yeha "plain light" font lagana hai */
+        /* -webkit-text-stroke: 1px #fff; /* ye ek aisi propraties hai jo apke text ke upar border banane ka kaam karati hai */
+        color: #fff;
+        font-weight: 500;
+        opacity: 1;
+    }
+    48%{
+        font-family:'Times New Roman', Times, serif;/* yeha "plain light" font lagana hai */
+        /* -webkit-text-stroke: 1px #fff; /* ye ek aisi propraties hai jo apke text ke upar border banane ka kaam karati hai */
+        color: #fff;
+        font-weight: 500;
+        opacity: 0;
+    }
+    50%{
+        font-family:'Courier New', Courier, monospace; /* yeha "silk serif" font lagana hai */
+         -webkit-text-stroke: 0.1px #fff;
+         font-weight: 500;
+         color: transparent;
+         opacity: 1;
+    }
+
+    100%{
+        font-family:'Courier New', Courier, monospace; /* yeha "silk serif" font lagana hai */
+         -webkit-text-stroke: 0.1px #fff;
+         font-weight: 500;
+         color: transparent;
+         opacity: 0;
+    }
+}
+
+
+/* main div */
+#main{
+    position: relative;
+    background-color:#151515;
+    z-index: 99;
+}
+
+
+
+
+
+/* page1 */
+#page1{
+    width: 100%;
+    height: 100vh;
+    background-color: #151515;
+    position: relative;
+    z-index: 100;
+}
+
+#page1 #nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2.3vw 5.5vw;
+}
+
+#nav-part2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3vw;
+}
+#nav-part2 h4{
+    font-size: 0.8vw;
+    font-weight: 500;
+}
+
+.hero{
+    width: 72%;
+    margin-left: 27%;
+    height: fit-content;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+   
+}
+
+.hero:nth-child(2){
+   margin-top: 18vh;
+}
+.hero h1{
+    font-size: 7.2vw;
+    font-weight: 600;
+    text-transform: uppercase;
+    line-height: 7.2vw;
+    position: relative;
+}
+#hero1::before{
+    content: "01";
+    position: absolute;
+    font-size: 3vw;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 100;
+    left: 20%;
+    top: 29%;
+}
+
+.hero h2{
+    font-size: 7.2vw;
+    font-weight: 600;
+    text-transform: uppercase;
+    line-height: 7.2vw;
+    border-bottom: 0.5vw solid #fff;
+    /* padding-bottom: 0.8vw;
+    transition: all ease 0.3s; */
+}
+
+.hero h2:hover{
+    -webkit-text-stroke: 2px  #fff;
+    color: transparent;
+    font-weight: 500;
+    border-bottom: 0.5vw solid #ffffff00;
+}
+
+
+
+
+
+
+/* page2 */
+#page2{
+    height: 100vh;
+    width: 100%;
+    padding-top: 17vh;
+    position: relative;
+}
+
+
+#video-container{
+    height: 66vh;
+    width: 71vw;
+    position: relative;
+    left: 28%;
+    background-color: red;
+    background-image: url(https://obys.agency/wp-content/uploads/2022/11/Showreel-2022-preview-1.jpg);
+    background-size: cover;
+    background-position: center;
+}
+#video-container video{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    opacity: 0;
+}
+
+#video-cursor{
+    background-color:#ffa63d ;
+    height: 9vw;
+    width: 9vw;
+    border-radius: 50%;
+    position: absolute;
+    top: -15%;
+    left: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+}
+
+#video-cursor i{
+    font-size: 2vw;
+}
+
+
+
+
+/* page3 */
+#page3{
+    min-height:100vh;
+    width: 100%;
+    background-color:#151515;
+    position: relative;
+    padding: 17vh 2vw;
+    margin-bottom: 40vh;
+    margin-top: 20vh;
+}
+#page3 h1{
+    font-size: 7vw;
+    text-transform: uppercase;
+    position: relative;
+    margin-left: 28vw;
+}
+#page3 h1::before{
+    content: "02";
+    position: absolute;
+    font-size: 3vw;
+    font-family: Arial, Helvetica, sans-serif;/* font family deni hai  silk serif*/
+    font-weight: 100;
+    left: -12%;
+    top: 8%;
+}
+#page3 .underline{
+    margin-left: 28vw;
+}
+
+#image-div-container{
+    /* background-color: red; */
+    padding: 1vw;
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+}
+.image-div{
+    height: 42vw;
+    width: 31vw;
+    position: relative;
+    overflow: hidden;
+    flex-shrink: 0;
+    margin: 1vw;
+    /* background-color: blue; */
+}
+
+.image-div:nth-child(1){
+    height: 29vw;
+    width: 21vw;
+}
+
+.image-div img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+.page3-circle1{
+   height: 23vw;
+   width: 23vw;
+   border: 2px solid #fff;
+   border-radius: 50%;
+   display: flex;
+   margin-top: 23vh;
+   position: relative;
+   margin-left: 10vw;
+   align-items: center;
+   flex-shrink: 0;
+   justify-content: center;
+}
+.page3-circle1 svg{
+    height: 30%;
+}
+
+.page3-circle2{
+   height: 23vw;
+   width: 23vw;
+   border: 2px solid #fff;
+   border-radius: 50%;
+   display: flex;
+   position: relative;
+   flex-shrink: 0;
+   align-items: center;
+   justify-content: center;
+   margin-top: 2vw;
+   margin-right: 3vw;
+   /* margin-left: 10vw; */
+    
+}
+.page3-circle2 svg{
+    height: 30%;
+    rotate: -45deg;
+}
+.circle-in{
+   height: 100%;
+   width: 100%;
+   position: absolute;
+   top: 0;
+   left: 0;
+   background-color:#fff;
+   color:black;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   transition: all ease 0.3s;
+     /* transition-delay: 0.6s; */
+   scale: 0;
+   border-radius: 50%;
+}
+
+.circle-in p{
+    font-size: 0.95vw;
+     color:black;
+     font-weight: 500;
+     width: 60%;
+     scale: 0;
+     transition: all ease 0.5s;
+     transition-delay: 0.3s;
+     opacity: 0;
+}
+.page3-circle1:hover .circle-in{
+   scale: 1;
+}
+.page3-circle1:hover p{
+    scale: 1;
+    opacity: 1;
+}
+
+.page3-circle2:hover .circle-in{
+   scale: 1;
+}
+.page3-circle2:hover p{
+    scale: 1;
+    opacity: 1;
+}
+
+
+
+/* page4 */
+#page4{
+    min-height: 100vh;
+    width: 100%;
+    background-color: #151515;
+    position: relative;
+    padding: 7vh 0;
+    /* margin-top: 35vh; */
+    /* margin-bottom: 350vh; */
+}
+
+#page4-content{
+    width: 72vw;
+    margin-left: 28%;
+    position: relative;
+}
+
+#page4-content h1{
+    font-size: 7vw;
+    text-transform: uppercase;
+    position: relative;
+}
+#page4-content h1::before{
+    content: "03";
+    position: absolute;
+    font-size: 3vw;
+    font-family: Arial, Helvetica, sans-serif;/* font family deni hai  silk serif*/
+    font-weight: 100;
+    left: -12%;
+    top: 8%;
+}
+
+#page4-content .underline{
+    height: 1px;
+    width: 100%;
+    background-color: #fff;
+    margin: 5vw 0;
+}
+#page4-content>p{  /* direct andar jo hoga usake liye (>)*/
+    font-size: 2.05vw;
+    width: 50%;
+    margin-bottom: 3vw;
+
+}
+#page4-flex{
+    display: flex;
+    /* align-items: center;
+    justify-content: center; */
+}
+
+#page4-flex img{
+    width: 48%;
+
+}
+#page4-flex p{
+    font-size: 0.9vw;
+    width: 19%;
+    margin-left: 1vw;
+}
+
+#page4-blue-div{
+    background-color: #3F7Df4;
+    width: 33vw;
+    padding: 3vw;
+    position: relative;
+    margin-top: -35vh;
+    margin-left: 26vw;
+}
+
+.blue-div-elem{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    /* background-color: red; */
+    padding: 1.7vw 0;
+    border-bottom: 2px solid #e0dcdcc6;
+}
+
+.blue-div-elem h4{
+    font-size: 1.4vw;
+    font-weight: 500;
+}
+.blue-div-elem p{
+    width: 40%;
+    font-size: 0.8vw;
+}
+
+
+
+
+
+
+/* page5 */
+#page5{
+ min-height: 100vh;
+ width: 100%;
+ /* padding: 5vw 0; */
+ position: relative;
+ margin-top: 20vw;
+}
+
+.elem{
+    /* background-color: red; */
+    white-space: nowrap;
+    overflow-x: hidden;
+    margin-bottom: -2vw;
+}
+.elem h1{
+    font-size: 7vw;
+    -webkit-text-stroke:1px #fff;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: transparent;
+    display: inline-block;
+    margin-right: 16px;
+    animation: anime;
+    animation-duration: 10s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes anime {
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(calc(-100% - 20px));
+    }
+    
+}
+
+.elem2{
+    /* background-color: red; */
+    white-space: nowrap;
+    overflow-x: hidden;
+    margin-bottom: -2vw;
+}
+.elem2 h1{
+    font-size: 7vw;
+    -webkit-text-stroke:1px #fff;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: transparent;
+    display: inline-block;
+    /* margin-right: 16px; */
+    transform: translateX(calc(-100% - 20px));
+    animation: anime;
+    animation-duration: 10s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: reverse;
+}
+
+.elem span{
+    font-style: italic;
+    font-family: "silk serif";
+    color: transparent;
+}
+.elem2 span{
+    font-style: italic;
+    font-family: "silk serif";
+    color: transparent;
+}
+
+#footer{
+    height: 85vh;
+    width: 100%;
+    background-color:#151515;
+    position: relative;
+    padding-left: 28vw;
+    padding-right: 2vw;
+    /* margin-top: 0vw; */
+    /* margin-bottom: 5vh; */
+}
+#footer h1{
+    font-size: 7vw;
+    text-transform: uppercase;
+    /* width: 60%; */
+    /* margin-left: 28vw; */
+    position: relative;
+}
+#footer h1::before{
+    content: "04";
+    position: absolute;
+    font-size: 3vw;
+    font-family: Arial, Helvetica, sans-serif;/* font family deni hai  silk serif*/
+    font-weight: 100;
+    left: -12%;
+    top: 8%;
+}
+.underline{
+    height: 1px;
+    width: 100%;
+    background-color: #fff;
+    margin: 3vw 0;
+}
+
+#footer-div{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding-right: 15vw;
+    padding-top: 4vw;
+    margin-bottom: 6vw;
+
+}
+
+#footer-div h6{
+    font-size: 0.9vw;
+    margin-bottom: 1.5vw;
+    font-weight: 500;
+}
+.box{
+    width: 20%;
+}
+#footer-div h5{
+    font-size: 1.4vw;
+    /* margin: 0.1vh 0; */
+    font-weight: 500;
+}
+
+#footer>h5{
+    font-weight: 500;
+    font-size: 1vw;
+}
+
+/* goory effrct ke liye  */
+._canvas_container{
+    z-index: 999999 !important;
+    pointer-events: none;
+}
+
+
+#flag{
+    height: 25vw;
+    position: absolute;
+    top: 0;
+    opacity: 0;
+    left: 0;
+    transform: translate(-50%,-50%);
+}
+
+#hero3{
+    /* background-color: red; */
+    z-index: 999;
+    position: relative;
+}
+
+
+
+/* responsive */
+@media (max-width:600px) {
+   #page1{
+    width: 100%;
+    height: 60vh;
+    background-color: #151515;
+    position: relative;
+    z-index: 100;
+    padding-top: 1px;
+    /* background-color: red; */
+}
+
+#page1 #nav{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 4.3vw 5vw;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+#nav svg{
+    scale: 0.8;
+}
+
+#nav-part2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3vw;
+    display: none;
+}
+#nav-part2 h4{
+    font-size: 0.8vw;
+    font-weight: 500;
+}
+
+.hero{
+    /* background-color: red; */
+    width: 72%;
+    margin-left: 5%;
+    height: fit-content;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+   
+}
+
+.hero:nth-child(2){
+   margin-top: 25vh;
+}
+.hero h1{
+    font-size: 9.8vw;
+    font-weight: 600;
+    text-transform: uppercase;
+    line-height: 10.5vw;
+    position: relative;
+}
+#hero1::before{
+    content: "01";
+    position: absolute;
+    font-size: 5vw;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 100;
+    left: 5%;
+    top: 35%;
+}
+
+.hero h2{
+    font-size: 9.8vw;
+    font-weight: 600;
+    text-transform: uppercase;
+    line-height: 10.5vw;
+    border-bottom: 0.6vw solid #fff;
+}
+
+ 
+
+#page2{
+    height: 58vh;
+    width: 100%;
+    padding-top: 6vh;
+    position: relative;
+}
+
+
+#video-container{
+    height: 52vh;
+    width: 100vw;
+    position: relative;
+    left: 0;
+    background-color: red;
+    background-image: url(https://obys.agency/wp-content/uploads/2022/11/Showreel-2022-preview-1.jpg);
+    background-size: cover;
+    background-position: center;
+}
+#video-container video{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    opacity: 0;
+}
+
+#video-cursor{
+    background-color:#ffa63d ;
+    height: 25vw;
+    width: 25vw;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    display: flex;
+    transform: translate(-50%,-50%);
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+}
+
+#video-cursor i{
+    font-size: 5vw;
+}
+
+
+
+
+#page3{
+    min-height:100vh;
+    width: 100%;
+    background-color:#151515;
+    position: relative;
+    padding: 17vh 3vw 0 3vw;
+    margin-bottom: 0vh;
+    margin-top: 0vh;
+}
+#page3 h1{
+    font-size: 9.5vw;
+    text-transform: uppercase;
+    position: relative;
+    margin-left: 2vw;
+    margin-bottom: 5vw;
+}
+#page3 h1::before{
+    content: "02";
+    position: absolute;
+    font-size: 5vw;
+    font-family: Arial, Helvetica, sans-serif;/* font family deni hai  silk serif*/
+    font-weight: 100;
+    left: 0%;
+    top: -66%;
+}
+#page3 .underline{
+    margin-left: 2vw;
+    width: 94%;
+}
+
+#image-div-container{
+    /* background-color: red; */
+    margin-top: 10vw;
+    padding: 1vw;
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+.image-div{
+    height: 110vw;
+    width: 90vw;
+    position: relative;
+    overflow: hidden;
+    flex-shrink: 0;
+    margin: 1vw;
+    margin-bottom: 8vw;
+    /* background-color: blue; */
+}
+
+.image-div:nth-child(1){
+     height: 110vw;
+    width: 90vw;
+}
+
+.image-div img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+.page3-circle1{
+   height: 23vw;
+   width: 23vw;
+   border: 2px solid #fff;
+   border-radius: 50%;
+   display: flex;
+   margin-top: 23vh;
+   position: relative;
+   margin-left: 10vw;
+   align-items: center;
+   flex-shrink: 0;
+   justify-content: center;
+   display: none;
+
+}
+.page3-circle1 svg{
+    height: 30%;
+}
+
+.page3-circle2{
+   height: 23vw;
+   width: 23vw;
+   border: 2px solid #fff;
+   border-radius: 50%;
+   display: flex;
+   position: relative;
+   flex-shrink: 0;
+   align-items: center;
+   justify-content: center;
+   margin-top: 2vw;
+   margin-right: 3vw;
+   display: none;
+   /* margin-left: 10vw; */
+    
+}
+.page3-circle2 svg{
+    height: 30%;
+    rotate: -45deg;
+}
+.circle-in{
+   height: 100%;
+   width: 100%;
+   position: absolute;
+   top: 0;
+   left: 0;
+   background-color:#fff;
+   color:black;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   transition: all ease 0.3s;
+     /* transition-delay: 0.6s; */
+   scale: 0;
+   border-radius: 50%;
+}
+
+.circle-in p{
+    font-size: 0.95vw;
+     color:black;
+     font-weight: 500;
+     width: 60%;
+     scale: 0;
+     transition: all ease 0.5s;
+     transition-delay: 0.3s;
+     opacity: 0;
+}
+.page3-circle1:hover .circle-in{
+   scale: 1;
+}
+.page3-circle1:hover p{
+    scale: 1;
+    opacity: 1;
+}
+
+.page3-circle2:hover .circle-in{
+   scale: 1;
+}
+.page3-circle2:hover p{
+    scale: 1;
+    opacity: 1;
+}
+
+
+/* 25 */
+
+/* page4 */
+#page4{
+    min-height: 100vh;
+    width: 100%;
+    background-color: #151515;
+    position: relative;
+    padding: 10vh 5vw;
+    /* margin-top: 35vh; */
+    /* margin-bottom: vh; */
+}
+
+#page4-content{
+    width: 90vw;
+    /* margin-left: 28%; */
+    position: relative;
+    margin-left: 0vw;
+    /* background-color: red; */
+}
+
+#page4-content h1{
+    font-size: 9.5vw;
+    text-transform: uppercase;
+    position: relative;
+}
+#page4-content h1::before{
+    content: "03";
+    position: absolute;
+    font-size: 5vw;
+    font-family: Arial, Helvetica, sans-serif;/* font family deni hai  silk serif*/
+    font-weight: 100;
+    left: 0%;
+    top: -68%;
+}
+
+#page4-content .underline{
+    height: 1px;
+    width: 100%;
+    background-color: #fff;
+    margin: 9vw 0 14vw 0;
+}
+#page4-content>p{  /* direct andar jo hoga usake liye (>)*/
+    font-size: 5.8vw;
+    width: 90%;
+    margin-bottom: 3vw;
+
+}
+#page4-flex{
+    display: flex;
+   flex-direction: column;
+}
+
+#page4-flex img{
+    width: 100%;
+    margin: 5vw 0 8vw 0;
+
+}
+#page4-flex p{
+    font-size: 4vw;
+    width: 90%;
+    margin-left: 0vw;
+    margin-bottom: 5vw;
+}
+
+#page4-blue-div{
+    background-color: #3F7Df4;
+    width: 90vw;
+    padding: 5vw;
+    padding-bottom: 15vw;
+    position: relative;
+    margin-top: 0vh;
+    margin-left: 0vw;
+}
+
+.blue-div-elem{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    /* background-color: red; */
+    padding: 4.7vw 0;
+    border-bottom: 2px solid #e0dcdcc6;
+}
+
+.blue-div-elem h4{
+    font-size: 3.9vw;
+    font-weight: 500;
+}
+.blue-div-elem p{
+    width: 50%;
+    font-size: 3.6vw;
+}
+
+#page4-content .underline:nth-last-child(1){
+    margin: 26vw 0 7vw 0;
+}
+
+
+#page5{
+ min-height: 60vh;
+ width: 100%;
+ /* padding: 5vw 0; */
+ position: relative;
+ margin-top: 1vw;
+}
+
+.elem{
+    /* background-color: red; */
+    white-space: nowrap;
+    overflow-x: hidden;
+    margin-bottom: -2vw;
+}
+.elem h1{
+    font-size: 12vw;
+    -webkit-text-stroke:1px #fff;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: transparent;
+    display: inline-block;
+    margin-right: 16px;
+    animation: anime;
+    animation-duration: 20s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes anime {
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(calc(-100% - 20px));
+    }
+    
+}
+
+.elem2{
+    /* background-color: red; */
+    white-space: nowrap;
+    overflow-x: hidden;
+    margin-bottom: -2vw;
+}
+.elem2 h1{
+    font-size: 12vw;
+    -webkit-text-stroke:1px #fff;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: transparent;
+    display: inline-block;
+    /* margin-right: 16px; */
+    transform: translateX(calc(-100% - 20px));
+    animation: anime;
+    animation-duration: 25s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: reverse;
+}
+
+.elem span{
+    font-style: italic;
+    font-family: "silk serif";
+    color: transparent;
+}
+.elem2 span{
+    font-style: italic;
+    font-family: "silk serif";
+    color: transparent;
+}
+
+#footer{
+    height: 108vh;
+    width: 100%;
+    background-color:#151515;
+    position: relative;
+    padding: 5vw 5vw;
+    padding: 5vw;
+}
+#footer h1{
+    font-size: 9.7vw;
+    text-transform: uppercase;
+    position: relative;
+}
+#footer h1::before{
+    content: "04";
+    position: absolute;
+    font-size: 5vw;
+    font-family: Arial, Helvetica, sans-serif;/* font family deni hai  silk serif*/
+    font-weight: 100;
+    left: 0%;
+    top: -68%;
+}
+.underline{
+    height: 1px;
+    width: 100%;
+    background-color: #fff;
+    margin: 8vw 0;
+}
+
+#footer-div{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-direction: column;
+    padding-right: 15vw;
+    padding-top: 4vw;
+    margin-bottom: 3vw;
+
+}
+
+#footer-div h6{
+    font-size: 4.9vw;
+    margin-bottom: 3.5vw;
+    font-weight: 500;
+}
+.box{
+    width: 30%;
+    margin-bottom: 5vw;
+}
+#footer-div h5{
+    font-size: 5.4vw;
+    margin-bottom: 1.5vw;
+    /* margin: 0.1vh 0; */
+    font-weight: 500;
+}
+
+#footer>h5{
+    font-weight: 500;
+    margin-bottom: 4vw;
+    font-size: 4vw;
+}
+
+
+
+}
